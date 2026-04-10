@@ -1,0 +1,18 @@
+# Credentials & certificates
+config.env
+certs/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated reports & data
+report_*.csv
+bets_*.xlsx
+*.xlsx
+
+# IDE
+.vscode/
+.idea/
