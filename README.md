@@ -61,7 +61,7 @@ Excel (predictions + probabilities)
 
 - **Python 3.9+**
 - A **Betfair account** with API access enabled
-- A **Betfair Application Key** ([how to get one]([https://docs.developer.betfair.com/display/1smk3cen4v3lu3yomq5qye0ni/Application+Keys](https://developer.betfair.com/)))
+- A **Betfair Application Key** ([how to get one](https://developer.betfair.com/)
 - **SSL certificates** for non-interactive login ([guide](https://docs.developer.betfair.com/display/1smk3cen4v3lu3yomq5qye0ni/Non-Interactive+%28bot%29+login))
 
 ## Installation
