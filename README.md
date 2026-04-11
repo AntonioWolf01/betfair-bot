@@ -68,7 +68,7 @@ Excel (predictions + probabilities)
 
 ```bash
 # Clone the repository
-git clone https://github.com/AntonioWolf01/betfair-value-betting.git
+git clone https://github.com/AntonioWolf01/betfair-bot.git
 cd betfair-value-betting
 
 # Create and activate a virtual environment
